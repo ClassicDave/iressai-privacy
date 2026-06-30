@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iressAI — Privacy Policy & Terms of Service</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fafafa;
+  }
+  h1 {
+    color: #1E3A5F;
+    font-size: 32px;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    color: #2563EB;
+    font-size: 18px;
+    margin-bottom: 4px;
+  }
+  .meta {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  h2 {
+    color: #1E3A5F;
+    font-size: 22px;
+    margin-top: 36px;
+    border-bottom: 2px solid #00D4FF;
+    padding-bottom: 6px;
+  }
+  h3 {
+    color: #2563EB;
+    font-size: 17px;
+    margin-top: 24px;
+  }
+  ul {
+    padding-left: 24px;
+  }
+  li {
+    margin-bottom: 8px;
+  }
+  .container {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>iressAI</h1>
+<div class="subtitle">Privacy Policy & Terms of Service</div>
+<div class="meta">Effective: June 2026 &nbsp;|&nbsp; Version 1.1</div>
+
+<h2>Privacy Policy</h2>
+
+<h3>What Data We Collect</h3>
+<p>iressAI collects the minimum data necessary to provide scam detection services:</p>
+<ul>
+<li><strong>Masked phone number patterns</strong> — when a call is received, a partial masked version of the phone number (e.g. +264 XX XXX X258) is analysed for scam patterns. The full phone number is never transmitted to any third party.</li>
+<li><strong>Call metadata</strong> — date, time, risk level — stored locally on your device only</li>
+<li><strong>Emergency contacts</strong> — stored locally on your device only</li>
+<li><strong>Community reports</strong> — if you report a scam number, only a masked version of the phone number and a timestamp are stored in our community database. No personal information is attached.</li>
+<li><strong>Anonymous usage analytics</strong> — app version, detection counts (no personal identifiers)</li>
+</ul>
+
+<h3>What We Do NOT Collect</h3>
+<ul>
+<li>We do not record, store, or transmit any audio from your calls</li>
+<li>We do not collect your name, email address, or any personally identifiable information</li>
+<li>We do not transmit full phone numbers to any third-party service</li>
+<li>We do not sell any data to third parties</li>
+<li>We do not track your location</li>
+<li>We do not access your SMS messages</li>
+<li>We do not access your WhatsApp or other messaging apps</li>
+</ul>
+
+<h3>How Data Is Used</h3>
+<ul>
+<li>Masked phone number patterns are sent to our secure backend server (hosted on Railway), which forwards them to the Anthropic Claude AI for scam pattern analysis. Only masked partial numbers are ever transmitted — never full phone numbers.</li>
+<li>Community-reported masked numbers are stored in Google Firebase Firestore to improve detection for all users.</li>
+<li>All call history is stored only on your device and can be deleted at any time.</li>
+</ul>
+
+<h3>Third-Party Services</h3>
+<p>iressAI uses the following third-party services:</p>
+<ul>
+<li><strong>Anthropic Claude API</strong> — AI analysis of masked call patterns. Anthropic processes this data per their privacy policy (<a href="https://anthropic.com/privacy">anthropic.com/privacy</a>). Only masked partial phone number patterns are shared — never full numbers.</li>
+<li><strong>Google Firebase</strong> — Anonymous authentication and community scam database (europe-west1 region). No personal data is stored.</li>
+<li><strong>Railway</strong> — Secure backend proxy server. Handles the masking of phone numbers before AI analysis. No data is stored on Railway beyond request logs.</li>
+</ul>
+
+<h3>Data Minimisation</h3>
+<p>iressAI is built on a privacy-first architecture:</p>
+<ul>
+<li>Phone numbers are masked on our backend before reaching any AI service</li>
+<li>Full numbers are never logged, stored, or transmitted to Anthropic</li>
+<li>On-device pattern matching runs first — many calls are analysed without any data leaving your phone at all</li>
+<li>Anonymous authentication means we cannot identify individual users</li>
+</ul>
+
+<h3>Data Storage & Security</h3>
+<p>Call history and contacts are stored in an encrypted SQLite database on your device. Community data is stored in Google Firebase (europe-west1 region) with access controls. Our backend server uses secret key authentication to prevent unauthorised access.</p>
+
+<h3>Your Rights</h3>
+<ul>
+<li>You can delete your call history at any time from the History screen</li>
+<li>You can delete your emergency contacts at any time</li>
+<li>You can turn off protection at any time using the dashboard toggle — no data will be collected while protection is off</li>
+<li>You can uninstall the app at any time — all local data will be deleted</li>
+</ul>
+
+<h2>Terms of Service</h2>
+
+<h3>Acceptance</h3>
+<p>By downloading and using iressAI, you agree to these Terms of Service. If you do not agree, please uninstall the app.</p>
+
+<h3>Service Description</h3>
+<p>iressAI is a scam call detection tool. It uses AI analysis and community reporting to identify potentially fraudulent phone calls. iressAI is designed as a tool to assist users — it does not guarantee detection of all scam calls and should not be relied upon as the sole means of protection against fraud.</p>
+
+<h3>Limitations of Liability</h3>
+<ul>
+<li>iressAI provides risk assessments based on patterns and AI analysis. These assessments may be incorrect.</li>
+<li>iressAI is not responsible for any financial loss, harm, or other damages resulting from a call that was incorrectly assessed as safe or from a call that was missed.</li>
+<li>iressAI is not a substitute for reporting scams to the Namibian Police Service or your financial institution.</li>
+</ul>
+
+<h3>Acceptable Use</h3>
+<ul>
+<li>You may not use iressAI to harass, stalk, or illegally monitor other individuals</li>
+<li>You may not submit false community reports</li>
+<li>You may not attempt to reverse-engineer, decompile, or tamper with the application</li>
+<li>You must comply with all applicable Namibian laws when using this application</li>
+</ul>
+
+<h3>Subscription Terms</h3>
+<ul>
+<li>Subscriptions are billed monthly (N$54.99) or annually (N$649.99) via Google Play</li>
+<li>Subscriptions automatically renew unless cancelled at least 24 hours before the renewal date</li>
+<li>Refunds are handled per Google Play's refund policy</li>
+<li>Premium features may change over time — we will provide reasonable notice of significant changes</li>
+</ul>
+
+<h3>Changes to Terms</h3>
+<p>We may update these Terms from time to time. Continued use of the app after changes constitutes acceptance of the updated Terms. We will notify users of significant changes via an in-app notification.</p>
+
+<h3>Contact</h3>
+<p>For privacy concerns or questions about these Terms, please contact us at <a href="mailto:landatechcc@gmail.com">landatechcc@gmail.com</a>.</p>
+
+<h3>Governing Law</h3>
+<p>These Terms are governed by the laws of the Republic of Namibia.</p>
+
+</div>
+</body>
+</html>
